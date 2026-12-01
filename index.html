@@ -415,24 +415,29 @@ Request A Quote
 
 <form>
 
-<input placeholder="Name">
 
-<input placeholder="Company">
+<form action="https://formspree.io/f/xppdvpbe" method="POST">
 
-<input placeholder="Email">
+<input type="text" name="name" placeholder="Name" required>
 
-<input placeholder="Phone">
+<input type="text" name="company" placeholder="Company">
 
+<input type="email" name="email" placeholder="Email" required>
 
-<select>
-<option>Equipment Type</option>
-<option>CRAH</option>
-<option>CRAC</option>
-<option>Chilled Water System</option>
+<input type="tel" name="phone" placeholder="Phone">
+
+<select name="equipment_type" required>
+<option value="">Equipment Type</option>
+<option value="CRAH">CRAH Units General</option>
+<option value="CRAC">CRAC Units General</option>
+<option value="CRAC">Updating Controls</option>
+<option value="CRAC">Condenser / Evap EC Fans</option>
+<option value="CRAC">BMS controls / integrations</option>
 </select>
 
 
-<textarea rows="5" placeholder="Tell us about your equipment, age, manufacturer, and controls."></textarea>
+
+<textarea name="message" rows="5" placeholder="Tell us about your equipment, age, manufacturer, and controls."></textarea>
 
 
 <button class="primary">
