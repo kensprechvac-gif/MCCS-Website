@@ -143,6 +143,49 @@ section {
     margin-bottom:15px;
 }
 
+/* OUR EXPERTISE */
+
+.expertise {
+    background:#050b14;
+}
+
+.expertise-grid {
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:20px 60px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.expertise-grid ul {
+    list-style:none;
+}
+
+.expertise-grid li {
+    position:relative;
+    padding:12px 10px 12px 30px;
+    color:#c9d5e3;
+    border-bottom:1px solid #16283d;
+}
+
+.expertise-grid li::before {
+    content:"✓";
+    position:absolute;
+    left:0;
+    color:#00aaff;
+    font-weight:bold;
+}
+
+@media(max-width:700px) {
+    .expertise-grid {
+        grid-template-columns:1fr;
+        gap:0;
+    }
+}
+
+
+
+
 /* STATEMENT */
 
 .highlight {
@@ -340,7 +383,7 @@ Don't Replace. Renew.
 <div class="card">
 <h3>Legacy CRAH Upgrades</h3>
 <p>
-Modern controllers, sensors, interfaces, and BACnet integration for aging chilled-water systems.
+Modern OEM controller upgrades, sensors, interfaces, and BACnet integration for aging CW / DX systems.
 </p>
 </div>
 
@@ -348,7 +391,7 @@ Modern controllers, sensors, interfaces, and BACnet integration for aging chille
 <div class="card">
 <h3>CRAC Modernization</h3>
 <p>
-Upgrade DX precision cooling equipment with smarter controls and improved reliability.
+Maintain full functionality of features such as fan speed control, static pressure control and 3rd party system integrations. 
 </p>
 </div>
 
@@ -356,7 +399,7 @@ Upgrade DX precision cooling equipment with smarter controls and improved reliab
 <div class="card">
 <h3>Building Automation</h3>
 <p>
-Connect legacy equipment to today's BMS platforms using open protocols.
+Connect legacy equipment to today's BMS platforms using BacNet IP / MSTP and fully functional point lists.
 </p>
 </div>
 
@@ -374,6 +417,37 @@ Avoid costly replacements by renewing proven mechanical infrastructure.
 
 </section>
 
+
+<section class="expertise">
+
+    <div class="container">
+
+        <h2 class="title">Our Expertise</h2>
+
+
+        <div class="expertise-grid">
+
+            <ul>
+                <li>Integrating OEM Controllers Into Legacy CRAH's / CRAC's</li>
+                <li>Integrating And Commissioning Of BMS Systems</li>
+                <li>Bacnet IP / MSTP</li>
+                <li>Mission Critical Enviroments And Applications</li>
+                <li>EC Fan Technology Including Evap And Condenser Fans</li>
+            </ul>
+
+            <ul>
+                <li>Chilled Water & DX Precision Cooling</li>
+                <li>Temperature & Humidity Control</li>
+                <li>Static Pressure Control</li>
+                <li>Sensor & Instrumentation Upgrades</li>
+                <li>Troubleshooting Of Complex CRAH & CRAC Systems</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
 
 
 <section class="highlight">
